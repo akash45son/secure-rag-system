@@ -33,3 +33,6 @@ Thumbs.db
 
 # Generated data
 data/processed/
+# Generated document and vector data
+data/raw/
+data/vector_store/
